@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dota-predictor-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "autoPort": true,
+      "env": {
+        "DATABASE_URL": "postgres://dota:dota@localhost:5433/dota",
+        "JWT_SECRET": "dev-super-secret-change-me",
+        "ADMIN_EMAILS": "3112joker3112@gmail.com"
+      }
+    }
+  ]
+}
